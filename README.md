@@ -1,200 +1,238 @@
-# 📊 Flipkart Customer Satisfaction (CSAT) Prediction
+# 📊 Flipkart Customer Satisfaction Prediction using Machine Learning
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=200&section=header&text=Flipkart%20CSAT%20Prediction&fontSize=32&fontColor=ffffff" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=200&section=header&text=Flipkart%20CSAT%20Prediction&fontSize=34&fontColor=ffffff" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" />
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" />
+</p>
+
+<h2 align="center">🤖 Machine Learning | 📊 Data Science | 🐍 Python</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Predicting+Customer+Satisfaction;Exploring+Machine+Learning+Models;XGBoost+%7C+Random+Forest+%7C+CatBoost;Data+Driven+Business+Insights;Understanding+Customer+Experience" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Data%20Science-blue?logo=python" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-XGBoost-orange" />
-  <img src="https://img.shields.io/badge/Status-Completed-success" />
-</p>
-
-<p align="center">
-  <b>Machine Learning Capstone Project</b>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SHAP-Explainable_AI-blueviolet?style=for-the-badge" />
 </p>
 
 ---
 
-## 📌 Project Overview
+## 🌟 About the Project
 
-This project focuses on predicting **Customer Satisfaction (CSAT) scores** using historical customer support interaction data from Flipkart.
+**Flipkart Customer Satisfaction Prediction** is a Machine Learning classification project that predicts customer satisfaction scores (CSAT) based on historical customer support interaction data.
 
-The objective is to develop a machine learning classification model that can predict customer satisfaction levels based on customer support interaction features.
+The main objective is to analyze customer support information, identify important factors affecting customer satisfaction, and build a classification model that predicts satisfaction scores from 1 to 5.
 
-By identifying customers who may be dissatisfied, businesses can take proactive actions to improve customer experience and service quality.
-
----
-
-## 🎯 Business Objective
-
-Customer satisfaction is an important factor in customer retention and business growth.
-
-This project aims to:
-
-- Predict customer satisfaction scores using machine learning
-- Identify patterns in customer support interactions
-- Handle imbalanced customer satisfaction classes
-- Compare multiple classification algorithms
-- Select the best-performing model
-- Understand important factors influencing customer satisfaction
+This project explores multiple machine learning algorithms and compares their performance to identify an effective prediction model.
 
 ---
 
-## 🧰 Technologies Used
+## 🎯 Project Objectives
 
+- Predict customer satisfaction scores using Machine Learning.
+- Analyze customer support interaction data.
+- Understand customer behavior and service quality.
+- Handle imbalanced target classes.
+- Compare different classification algorithms.
+- Optimize model performance using hyperparameter tuning.
+- Identify important features using SHAP analysis.
+
+---
+
+## 📂 Dataset Information
+
+**Dataset Name:** Flipkart Customer Support Data
+
+**Target Variable:** `CSAT Score`
+
+The target variable contains five satisfaction categories:
+
+| CSAT Score | Meaning |
+|---|---|
+| 1 | Very Dissatisfied |
+| 2 | Dissatisfied |
+| 3 | Neutral |
+| 4 | Satisfied |
+| 5 | Very Satisfied |
+
+### Dataset Features
+
+- Channel Name
+- Category and Sub-category
+- Customer Remarks
+- Product Category
+- Item Price
+- Response Time
+- Connected Handling Time
+- Agent Information
+- Supervisor and Manager
+- Agent Shift
+- Tenure Bucket
+- Customer City
+
+**Data preparation:** The project documents 84,810 records with 15 selected features before encoding. The encoded feature set contains 33 features.
+
+---
+
+## 🛠️ Technologies & Libraries
+
+### Programming Language
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Processing | Pandas, NumPy |
-| Machine Learning | Scikit-learn |
-| Classification Models | Random Forest, XGBoost, CatBoost |
-| Model Optimization | GridSearchCV |
-| Evaluation | Accuracy, F1 Score, ROC-AUC |
-| Visualization | Matplotlib, Seaborn |
-| Explainability | SHAP |
+### Python Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+</p>
 
 ---
 
 ## ⚙️ Project Workflow
 
-<p align="center">
-  <img src="https://img.shields.io/badge/1-Data%20Preparation-blue" />
-  →
-  <img src="https://img.shields.io/badge/2-Model%20Training-purple" />
-  →
-  <img src="https://img.shields.io/badge/3-Evaluation-orange" />
-  →
-  <img src="https://img.shields.io/badge/4-Optimization-green" />
-</p>
+### 1. Data Collection and Understanding
+- Load the customer support dataset.
+- Understand the dataset structure.
+- Explore features and target variables.
+- Identify missing values and data types.
 
-### 1. Data Preparation
-- Prepared customer support interaction data
-- Processed features for machine learning
-- Prepared training and testing datasets
-- Addressed class imbalance using sample weights and class weights
+### 2. Exploratory Data Analysis (EDA)
+- Analyze customer satisfaction distribution.
+- Explore customer support channels.
+- Study response and handling times.
+- Understand relationships between features.
 
-### 2. Model Building
+### 3. Data Preprocessing
+- Handle missing values.
+- Encode categorical variables.
+- Apply ordinal encoding and one-hot encoding.
+- Prepare numerical features.
+- Handle class imbalance.
 
-The following machine learning models were implemented:
+### 4. Feature Engineering
+- Select relevant features.
+- Transform categorical variables.
+- Remove unnecessary or low-variance features.
+- Prepare data for model training.
+
+### 5. Machine Learning Model Building
+
+The following classification algorithms were explored:
 
 - Random Forest Classifier
 - XGBoost Classifier
 - CatBoost Classifier
-- Ensemble Model
+- Ensemble Classification Model
 
-### 3. Model Evaluation
+### 6. Hyperparameter Optimization
 
-Models were evaluated using:
+- GridSearchCV
+- Stratified K-Fold Cross Validation
+- Weighted F1 Score optimization
+- Model parameter tuning
 
-- Accuracy
-- Weighted F1 Score
-- Macro ROC-AUC Score
-- Classification Report
+### 7. Model Evaluation
+
+The models were evaluated using:
+
+- Accuracy Score
+- Precision
+- Recall
+- F1 Score
+- ROC-AUC Score
 - Confusion Matrix
+- Classification Report
 
-### 4. Hyperparameter Tuning
+### 8. Model Explainability
 
-GridSearchCV was used to optimize model parameters.
-
-Stratified K-Fold cross-validation was applied to evaluate model performance across different data splits.
-
-### 5. Model Explainability
-
-SHAP was used to understand the contribution of different features to model predictions.
+SHAP (SHapley Additive exPlanations) was used to understand feature contributions and interpret model predictions.
 
 ---
 
-## 🤖 Machine Learning Models
+## 🤖 Machine Learning Algorithms
 
-### Random Forest
-
-Random Forest combines multiple decision trees to improve prediction stability and reduce overfitting.
-
-### XGBoost
-
-XGBoost uses gradient boosting to build decision trees sequentially, with each tree helping correct errors made by previous trees.
-
-### CatBoost
-
-CatBoost is a gradient boosting algorithm designed to work effectively with categorical features and structured datasets.
+| Algorithm | Description |
+|---|---|
+| Random Forest | Uses multiple decision trees for classification |
+| XGBoost | Uses gradient boosting to improve prediction performance |
+| CatBoost | Gradient boosting algorithm designed to handle categorical data |
+| Ensemble Model | Combines multiple models to generate predictions |
 
 ---
 
-## 📈 Model Performance
+## 🏆 Model Performance
 
-The following results are based on the reported project evaluation.
+### Best Performing Model: XGBoost
 
-| Model | Weighted F1 Score | ROC-AUC Score |
-|---|---:|---:|
-| Random Forest | 0.79 | 0.8914 |
-| XGBoost | 0.81 | 0.8920 |
-| CatBoost | 0.80 | 0.8920 |
-| Ensemble Model | 0.80 | 0.8910 |
+The XGBoost classifier achieved the best reported weighted F1 score in the model comparison.
 
-### 🏆 Best Model: XGBoost
+| Evaluation Metric | Result |
+|---|---:|
+| Accuracy | 81% |
+| Weighted F1 Score | 0.81 |
+| Macro ROC-AUC | Approximately 0.89 |
 
-XGBoost was selected as the final prediction model.
-
-Reported performance:
-
-- **Accuracy:** 81%
-- **Weighted F1 Score:** 0.81
-- **Macro ROC-AUC Score:** 0.8920
-
-XGBoost achieved the highest reported Weighted F1 Score among the compared models.
+*Results are reported from the project experiments. Performance can vary depending on the evaluation setup.*
 
 ---
 
-## 🔍 Feature Importance & SHAP Analysis
+## 🔍 Feature Importance using SHAP
 
-SHAP (SHapley Additive exPlanations) was used to understand which features influenced the model's predictions.
+SHAP was implemented to understand which features influence customer satisfaction predictions.
 
-Important features identified in the project include:
+Important features discussed in the analysis include:
 
 - `Chance_to_churn`
 - `sentiment_score`
 - `response_time_minutes`
 - `connected_handling_time`
 - `sentiment_label`
-- `Tenure Bucket_0-30`
+- `Tenure Bucket`
 
-SHAP analysis helps improve model interpretability and provides insights into factors associated with customer satisfaction.
-
----
-
-## 💼 Business Insights
-
-The model can support business decisions by helping organizations:
-
-- Identify potentially dissatisfied customers
-- Prioritize customer support interactions
-- Improve customer service response time
-- Identify areas for agent training
-- Support customer retention strategies
-- Improve overall customer experience
+SHAP provides insights into how individual features contribute to the model's predictions.
 
 ---
 
-## 📂 Project Structure
+## 💡 Business Benefits
+
+This project can help businesses:
+
+- Identify potentially dissatisfied customers.
+- Improve customer support quality.
+- Understand factors affecting customer experience.
+- Optimize customer service response times.
+- Identify areas for agent performance improvement.
+- Support customer retention strategies.
+
+---
+
+## 📁 Project Structure
 
 ```text
-flipkart-csat-prediction/
+flipkart-customer-satisfaction-ml/
 │
 ├── data/
 │   └── README.md
 │
 ├── notebooks/
-│   └── CSAT_Prediction.ipynb
+│   └── flipkart_csat_analysis.ipynb
+│
+├── src/
+│   └── flipkart_customer_satisfaction_classification.py
 │
 ├── images/
 │   ├── confusion_matrix.png
@@ -206,18 +244,16 @@ flipkart-csat-prediction/
 └── .gitignore
 ```
 
-Update the filenames according to the actual files you upload.
-
 ---
 
 ## 🚀 Future Improvements
 
-- Improve prediction performance for minority classes
-- Perform additional feature engineering
-- Explore advanced ensemble techniques
-- Build an interactive CSAT prediction dashboard
-- Deploy the model using Streamlit or Flask
-- Develop a real-time customer satisfaction prediction system
+- Improve prediction performance for minority CSAT classes.
+- Perform additional feature engineering.
+- Develop an interactive customer satisfaction dashboard.
+- Deploy the trained model using Streamlit.
+- Create a real-time CSAT prediction application.
+- Improve explainability and model monitoring.
 
 ---
 
@@ -227,19 +263,27 @@ Update the filenames according to the actual files you upload.
 
 🎓 Electronics and Telecommunication Engineering  
 🏫 Wainganga College of Engineering and Management  
-📊 Aspiring Data Scientist
+📊 Aspiring Data Scientist  
+🤖 Machine Learning Enthusiast
 
 <p align="center">
   <a href="https://github.com/turkarlucky1-dotcom">
-    <img src="https://img.shields.io/badge/GitHub-Lucky%20Turkar-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/lucky-turkar-977440373">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:turkarlucky1@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  ⭐ If you find this project interesting, consider giving it a star! ⭐
+  ⭐ If you find this project useful, don't forget to give it a star! ⭐
+</p>
+
+<p align="center">
+  <i>"Turning Customer Data into Business Insights."</i>
 </p>
